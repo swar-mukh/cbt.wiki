@@ -1,5 +1,3 @@
-# cbt
-
 `cbt` or "**C**++ **B**uild **T**ool" is a single binary build tool aimed to provide a standard application structure and facilitate code re-use, thereby making working with C++ a breeze.
 
 ## Philosophy
